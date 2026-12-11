@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.theiaap/iaap",
+  "title": "IAAP · International Association of Art Photographers",
+  "description": "Photo salons open for entry, photographers' records, judges and honors of IAAP, from theiaap.com",
+  "version": "1.1.0",
+  "websiteUrl": "https://theiaap.com/connect/",
+  "repository": {
+    "url": "https://github.com/theiaap/iaap-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://theiaap.com/images/logo_sqare.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://theiaap.com/mcp"
+    }
+  ]
+}
